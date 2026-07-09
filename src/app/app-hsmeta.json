@@ -1,0 +1,29 @@
+{
+  "uid": "ndi_quotes_app",
+  "type": "app",
+  "config": {
+    "name": "NDI Quotes",
+    "description": "Sent quotes from the NDI Order & Quote App",
+    "distribution": "private",
+    "auth": {
+      "type": "static",
+      "requiredScopes": [
+        "oauth",
+        "crm.objects.contacts.read"
+      ],
+      "optionalScopes": [],
+      "conditionallyRequiredScopes": []
+    },
+    "permittedUrls": {
+      "fetch": ["https://orders.nationaldental.com/api/hubspot/card-data"],
+      "iframe": [],
+      "img": []
+    },
+    "support": {
+      "supportEmail": "support@example.com",
+      "documentationUrl": "https://example.com/docs",
+      "supportUrl": "https://example.com/support",
+      "supportPhone": "+18005555555"
+    }
+  }
+}

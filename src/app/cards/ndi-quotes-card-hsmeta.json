@@ -1,0 +1,12 @@
+{
+  "uid": "ndi_quotes_card",
+  "type": "card",
+  "config": {
+    "name": "NDI Quotes",
+    "location": "crm.record.sidebar",
+    "entrypoint": "/app/cards/NDIQuotesCard.jsx",
+    "objectTypes": [
+      "contacts"
+    ]
+  }
+}
