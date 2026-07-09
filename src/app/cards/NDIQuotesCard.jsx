@@ -78,7 +78,7 @@ const NDIQuotesCard = ({ context }) => {
       <Box padding="medium">
         <Flex direction="row" align="center" gap="small">
           <Icon name="salesQuote" />
-          <Heading>NDI Quotes</Heading>
+          <Text variant="microcopy">Showing quotes sent in the last 30 days</Text>
         </Flex>
         <Divider size="small" />
         {quotes.map((quote, index) => (
